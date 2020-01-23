@@ -9,7 +9,7 @@ TODO: ![scheme]()
 
 The pipeline can be divided into two prime parts:
 
-* **Reference preparation** ([manual](https://github.com/gimelbrantlab/GATKstar/wiki/1.-Reference-preparation))
+* **Reference preparation** ([worked example](https://github.com/gimelbrantlab/GATKstar/wiki/1.-Reference-preparation))
   constructs individual paternal and maternal genomes, creates heterozigous VCF.
 
 * **Creation of tables with Allelic Counts** ([worked example](https://github.com/gimelbrantlab/GATKstar/wiki/2.-Allelic-Counts-Table-Creation))
