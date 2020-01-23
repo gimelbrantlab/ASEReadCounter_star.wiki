@@ -1,4 +1,9 @@
-* [GATK\* manual](https://github.com/gimelbrantlab/GATKstar/wiki)
-  * [1. Reference preparation](https://github.com/gimelbrantlab/GATKstar/wiki/1.-Reference-preparation)
-    * ...
-  * [2. Allelic Counts table creation](https://github.com/gimelbrantlab/GATKstar/wiki/2.-Allelic-Counts-Table-Creation)
+* [GATK\* manual home page](https://github.com/gimelbrantlab/GATKstar/wiki)
+* [1. Reference preparation](https://github.com/gimelbrantlab/GATKstar/wiki/1.-Reference-preparation)
+  * [Initial files](https://github.com/gimelbrantlab/GATKstar/wiki/1.-Reference-preparation#initial-files-needed-for-the-analysis)
+  * [Preparing files for using as reference](https://github.com/gimelbrantlab/GATKstar/wiki/1.-Reference-preparation#preparing-files-for-using-as-reference)
+  * [Reference preparation](https://github.com/gimelbrantlab/GATKstar/wiki/1.-Reference-preparation#reference-preparation)
+    * [Pseudoreference fasta](https://github.com/gimelbrantlab/GATKstar/wiki/1.-Reference-preparation#pseudoreference-fasta-creation)
+    * [Heterozygous VCF](https://github.com/gimelbrantlab/GATKstar/wiki/1.-Reference-preparation#heterozygousparental-vcf-creation)
+  * [Additional tables](https://github.com/gimelbrantlab/GATKstar/wiki/1.-Reference-preparation#additional-tables-with-regions-and-variants-of-interest-needed-in-further-analysis)
+* [2. Allelic Counts table creation](https://github.com/gimelbrantlab/GATKstar/wiki/2.-Allelic-Counts-Table-Creation)
