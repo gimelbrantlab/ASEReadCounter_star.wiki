@@ -5,7 +5,7 @@ This pipeline was used as the main procedure for creating tables of gene allelic
 
 >_"Unexpected variability of allelic imbalance estimates from RNA sequencing", Mendelevich A.*, Vinogradova S.*, Gupta S., Mironov A., Synyaev S., Gimelbrant A._
 
-![pic](https://github.com/gimelbrantlab/GATKstar/wiki/img/GATKstar_QCumber_scheme.png)
+TODO: ![scheme]()
 
 The pipeline can be divided into two prime parts:
 
@@ -15,6 +15,6 @@ The pipeline can be divided into two prime parts:
 * **Creation of tables with Allelic Counts** ([worked example](https://github.com/gimelbrantlab/GATKstar/wiki/2.-Allelic-Counts-Table-Creation))
   maps the reads from RNA-seq experiments to these genomes and counts the number of reads which map to either the reference or alternate allele at each heterozygous SNP, estimates allelic imbalance for individual genes summarizing information from SNPs.
 
-TODO: ![scheme]()
-
 The resulting allelic counts tables can be used for allelic imbalance analysis via [QCumber](https://github.com/gimelbrantlab/QCumber).
+
+![pic](https://github.com/gimelbrantlab/GATKstar/wiki/img/GATKstar_QCumber_scheme.png)
