@@ -16,4 +16,3 @@ The pipeline can be divided into two prime parts:
 The resulting allelic counts tables can be used for allelic imbalance analysis via [QCumber](https://github.com/gimelbrantlab/QCumber).
 
 ![pic](https://github.com/gimelbrantlab/GATKstar/wiki/img/GATKstar_flowchart.svg)
-![pic](https://github.com/gimelbrantlab/GATKstar/wiki/img/GATKstar_flowchart.png)
