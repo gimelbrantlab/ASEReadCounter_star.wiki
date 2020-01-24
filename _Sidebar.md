@@ -1,4 +1,5 @@
 * [GATK\* manual home page](https://github.com/gimelbrantlab/GATKstar/wiki)
+* [Prerequisites](https://github.com/gimelbrantlab/GATKstar/wiki/Prerequisites:-tools-and-packages)
 * [1. Reference preparation](https://github.com/gimelbrantlab/GATKstar/wiki/1.-Reference-preparation)
   1. [Initial files](https://github.com/gimelbrantlab/GATKstar/wiki/1.-Reference-preparation#initial-files-needed-for-the-analysis)
   1. [Preparing files for using as reference](https://github.com/gimelbrantlab/GATKstar/wiki/1.-Reference-preparation#preparing-files-for-using-as-reference)
