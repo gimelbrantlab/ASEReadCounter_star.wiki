@@ -1,4 +1,4 @@
-* [GATK\* manual home page](https://github.com/gimelbrantlab/GATKstar/wiki)
+* [ASEReadCounter\* manual home page](https://github.com/gimelbrantlab/GATKstar/wiki)
 * [Prerequisites](https://github.com/gimelbrantlab/GATKstar/wiki/Prerequisites:-tools-and-packages)
 * [1. Reference preparation](https://github.com/gimelbrantlab/GATKstar/wiki/1.-Reference-preparation)
   1. [Initial files](https://github.com/gimelbrantlab/GATKstar/wiki/1.-Reference-preparation#initial-files-needed-for-the-analysis)
