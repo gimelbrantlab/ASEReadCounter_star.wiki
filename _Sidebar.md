@@ -1,7 +1,7 @@
 * [ASEReadCounter\* manual home page](https://github.com/gimelbrantlab/ASEReadCounter_star/wiki)
 * [Prerequisites](https://github.com/gimelbrantlab/ASEReadCounter_star/wiki/Prerequisites:-tools-and-packages)
 * [1. Reference preparation](https://github.com/gimelbrantlab/ASEReadCounter_star/wiki/1.-Reference-preparation)
-  1. [Initial files](https://github.com/gimelbrantlab/ASEReadCounter_star/wiki/1.-Reference-preparation#initial-files-needed-for-the-analysis)
+  1. [Initial files](https://github.com/gimelbrantlab/ASEReadCounter_star/wiki/1.-Reference-preparation#files-needed-at-the-very-beginning-of-the-analysis)
   1. [Preparing files for using as reference](https://github.com/gimelbrantlab/ASEReadCounter_star/wiki/1.-Reference-preparation#preparing-files-for-using-as-reference)
   1. [Reference preparation](https://github.com/gimelbrantlab/ASEReadCounter_star/wiki/1.-Reference-preparation#reference-preparation)
       * [Pseudoreference fasta](https://github.com/gimelbrantlab/ASEReadCounter_star/wiki/1.-Reference-preparation#pseudoreference-fasta-creation)
