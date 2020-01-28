@@ -15,4 +15,4 @@ The pipeline can be divided into two main parts:
 
 The resulting allelic counts tables can be used for allelic imbalance analysis via [QCumber](https://github.com/gimelbrantlab/QCumber).
 
-![pic](https://github.com/gimelbrantlab/ASEReadCounter_star/wiki/img/GATKstar_flowchart.svg)
+![pic](https://github.com/gimelbrantlab/ASEReadCounter_star/wiki/img/ASEReadsCounterstar_flowchart.svg)
