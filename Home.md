@@ -19,5 +19,7 @@ This pipeline was used as the main procedure for creating tables of gene allelic
 
 ***
 
-[Next](https://github.com/gimelbrantlab/ASEReadCounter_star/wiki/1.-Reference-preparation)
 
+<p align="center">
+  [Next](https://github.com/gimelbrantlab/ASEReadCounter_star/wiki/1.-Reference-preparation)
+</p>
