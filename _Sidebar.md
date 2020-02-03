@@ -1,4 +1,4 @@
-* [ASEReadCounter\* manual home page](https://github.com/gimelbrantlab/ASEReadCounter_star/wiki)
+* [**ASEReadCounter\* manual home page**](https://github.com/gimelbrantlab/ASEReadCounter_star/wiki)
 * [Prerequisites](https://github.com/gimelbrantlab/ASEReadCounter_star/wiki/Prerequisites:-tools-and-packages)
 * [1. Reference preparation](https://github.com/gimelbrantlab/ASEReadCounter_star/wiki/1.-Reference-preparation)
   1. [Initial files](https://github.com/gimelbrantlab/ASEReadCounter_star/wiki/1.-Reference-preparation#files-needed-at-the-very-beginning-of-the-analysis)
