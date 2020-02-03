@@ -1,10 +1,6 @@
 # ASEReadCounter* pipeline for Allelic Counting
 ([GATK](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-015-0762-6)-like) data preprocessing for Allele-specific expression analysis on RNA-seq data.
 
-This pipeline was used as the main procedure for creating tables of gene allelic counts for the further AI analysis with [QCumber](https://github.com/gimelbrantlab/QCumber) in paper
-
->_"Unexpected variability of allelic imbalance estimates from RNA sequencing", Mendelevich A.\*, Vinogradova S.\*, Gupta S., Mironov A., Sunyaev S., Gimelbrant A._
-
 The pipeline can be divided into two main parts:
 
 1. **Reference preparation** ([worked example](https://github.com/gimelbrantlab/ASEReadCounter_star/wiki/1.-Reference-preparation))
@@ -16,3 +12,12 @@ The pipeline can be divided into two main parts:
 The resulting allelic counts tables can be used for allelic imbalance analysis via [QCumber](https://github.com/gimelbrantlab/QCumber).
 
 ![pic](https://github.com/gimelbrantlab/ASEReadCounter_star/wiki/img/ASEReadCounter_star_flowchart.svg)
+
+This pipeline was used as the main procedure for creating tables of gene allelic counts for the further AI analysis with [QCumber](https://github.com/gimelbrantlab/QCumber) in paper
+
+>_"Unexpected variability of allelic imbalance estimates from RNA sequencing", Mendelevich A.\*, Vinogradova S.\*, Gupta S., Mironov A., Sunyaev S., Gimelbrant A._
+
+***
+
+[Next](https://github.com/gimelbrantlab/ASEReadCounter_star/wiki/1.-Reference-preparation)
+
