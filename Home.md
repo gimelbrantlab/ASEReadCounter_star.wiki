@@ -3,7 +3,7 @@
 
 The pipeline can be divided into two main parts:
 
-1. **Reference preparation** ([worked example](https://github.com/gimelbrantlab/ASEReadCounter_star/wiki/1.-Reference-preparation))
+0. **Reference preparation** ([worked example](https://github.com/gimelbrantlab/ASEReadCounter_star/wiki/1.-Reference-preparation))
   constructs individual paternal and maternal genomes, creates heterozigous VCF.
 
 1. **Creation of tables with Allelic Counts** ([worked example](https://github.com/gimelbrantlab/ASEReadCounter_star/wiki/2.-Allelic-Counts-Table-Creation))
