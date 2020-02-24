@@ -9,11 +9,11 @@ The pipeline can be divided into two main parts:
 1. **Creation of tables with Allelic Counts** ([worked example](https://github.com/gimelbrantlab/ASEReadCounter_star/wiki/2.-Allelic-Counts-Table-Creation))
   maps the reads from RNA-seq experiments to these genomes and counts the number of reads which map to either the reference or alternate allele at each heterozygous SNP, estimates allelic imbalance for individual genes summarizing information from SNPs.
 
-The resulting allelic counts tables can be used for allelic imbalance analysis via [QCumber](https://github.com/gimelbrantlab/QCumber).
+The resulting allelic counts tables can be used for allelic imbalance analysis via [Qllelic](https://github.com/gimelbrantlab/Qllelic).
 
 ![pic](https://github.com/gimelbrantlab/ASEReadCounter_star/wiki/img/ASEReadCounter_star_flowchart.svg)
 
-This pipeline was used as the main procedure for creating tables of gene allelic counts for the further AI analysis with [QCumber](https://github.com/gimelbrantlab/QCumber) in paper
+This pipeline was used as the main procedure for creating tables of gene allelic counts for the further AI analysis with [Qllelic](https://github.com/gimelbrantlab/Qllelic) in paper
 
 >_"Unexpected variability of allelic imbalance estimates from RNA sequencing", Mendelevich A.\*, Vinogradova S.\*, Gupta S., Mironov A., Sunyaev S., Gimelbrant A._
 
