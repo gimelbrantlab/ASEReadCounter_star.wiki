@@ -1,4 +1,7 @@
-These are the versions of tools we used. 
+simple install: `docker pull sasha/ase`
+
+
+versions of tools we used. 
 
 ```
 bash (v4.2.46)
